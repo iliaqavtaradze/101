@@ -1,0 +1,37 @@
+/* 1) შექმენით ანიმაცია, რომელსაც გამოიყენებთ div ელემენტზე. ანიმაციის მთავარი შინაარსია ყოველ 1 წამში div-ი იცვლიდეს უკანა ფონის ფერს, სულ უნდა გქონდეთ 5 ფერის ცვლილება. გამოიყენეთ დღევანდელ გაკვეთილზე ახსნილი და ნასწავლი კუთვნილებები */
+/* დაუმატეთ ზემოთ აღნიშნულ ანიმაციას გადიდების კუთვნილება სინქრონულად ანიმაციის მიმდონარეობისას (transform - scale) */
+body{ 
+    height: 100vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+div{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    animation: tungtungsaxur 5s infinite linear;
+}
+@keyframes tungtungsaxur{
+    0%{}
+    20%{
+        background-color: blue;
+        transform: scaleX(2)
+    }
+    40%{
+        background-color: red;
+        transform: scaleX(1)
+    }
+    60%{
+        background-color: blue;
+        transform: scaleX(2)
+    }
+    80%{
+        background-color: red;
+        transform: scaleX(1)
+    }
+    100%{
+        background-color: blue;
+        transform: scaleX(2)
+    }
+}
