@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <main class="container">
+    <header class="header">
+      <img src="./images/logo.svg" alt="Base Apparel" class="logo" />
+    </header>
+
+    <picture class="hero">
+      <source media="(min-width: 900px)" srcset="./images/hero-desktop.jpg" />
+      <img src="./images/hero-mobile.jpg" alt="Model wearing orange button-up shirt" />
+    </picture>
+
+    <section class="content">
+      <h1 class="title">
+        <span>We're</span>
+        coming soon
+      </h1>
+
+      <p class="description">
+        Hello fellow shoppers! We're currently building our new fashion store.
+        Add your email below to stay up-to-date with announcements and our launch deals.
+      </p>
+
+      <form class="signup-form" action="#" method="post">
+        <div class="input-group">
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Email Address"
+            aria-label="Email Address"
+            required
+          />
+          <img
+            src="./images/icon-error.svg"
+            alt=""
+            aria-hidden="true"
+            class="error-icon"
+          />
+          <button type="submit" aria-label="Submit email">
+            <img src="./images/icon-arrow.svg" alt="" aria-hidden="true" />
+          </button>
+          <p class="error-message" role="alert">Please provide a valid email</p>
+        </div>
+      </form>
+    </section>
+</body>
+</html>
